@@ -11,6 +11,7 @@ function Navbar() {
     logout();
     navigate("/login");
   };
+  // this is the navigation 
 
   return (
     <nav className="navbar">
